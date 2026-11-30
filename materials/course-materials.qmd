@@ -205,11 +205,13 @@ bibliography: slides/refs.bib
 
 ### Week 10
 
+-   ***Special Monday session:*** \[[Zoom discussion session with capstone alumni](https://ucsb.zoom.us/j/6425299662)]
+
 -   ***Tuesday meeting:*** Vignette draft presentations, day one
 
 <!-- capstone project overviews \[[slides](slides/week10-projects.qmd)\] -->
 
-<!-- -   ***Section meeting:*** office hours for vignette help -->
+-   ***Section meeting:*** office hours for vignette help
 
 <!-- -   ***Thursday meeting:*** vignette presentation/exchange/feedback \[[feedback form](https://forms.gle/1jbeP7B4EZscx1sD9)\] -->
 
