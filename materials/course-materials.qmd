@@ -213,6 +213,10 @@ bibliography: slides/refs.bib
 
 -   ***Section meeting:*** office hours for vignette help
 
+### Finals Week
+
+-   ***Mandatory Zoom meeting, Thursday Dec. 10th, 4 PM:*** Our last two groups will present. See Zoom link in Canvas announcements.
+
 <!-- -   ***Thursday meeting:*** vignette presentation/exchange/feedback \[[feedback form](https://forms.gle/1jbeP7B4EZscx1sD9)\] -->
 
 <!-- -   ***Assignments*** due by Sunday, 12/14***:*** -->
